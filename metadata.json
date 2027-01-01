@@ -1,0 +1,6 @@
+{
+  "name": "WarEra: Global Command",
+  "description": "Modern cross-platform geopolitical grand strategy MMO with real-time territorial warfare, industrial economy, live marketplace, and military units.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
